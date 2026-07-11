@@ -1,0 +1,11 @@
+---
+# Task: configure a Rails application server.
+#
+# Write a play targeting the `app` hosts that installs the runtime and
+# database client libraries, creates the deploy user and app directory,
+# installs a Puma systemd unit, and sets up log rotation. The grader
+# checks this is a valid playbook with at least three configuration tasks.
+- name: Configure Rails application servers
+  hosts: app
+  become: true
+  tasks: []

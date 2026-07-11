@@ -1,0 +1,7 @@
+.terraform/
+*.tfplan
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+test-results.json
+node_modules/

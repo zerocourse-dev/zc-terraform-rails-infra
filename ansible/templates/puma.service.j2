@@ -1,0 +1,14 @@
+[Unit]
+Description=Puma HTTP Server for {{ app_dir }}
+After=network.target
+
+[Service]
+Type=notify
+User={{ app_user }}
+WorkingDirectory={{ app_dir }}
+ExecStart=/home/{{ app_user }}/.rbenv/shims/bundle exec puma -C config/puma.rb
+Restart=always
+KillMode=process
+
+[Install]
+WantedBy=multi-user.target
